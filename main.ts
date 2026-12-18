@@ -1,3 +1,9 @@
+// Jingjing's Starrail Cards entrypoint: hand the finished card game in.
+// The game itself lives in game/ (title, battle table, reward draft, defeat);
+// this program copies it plus the four screenshots to the output folder and
+// writes dossier.json through the vendored make.fun library, unchanged.
+const ENTRY_NAME = "Jingjing's Starrail Cards";
+console.log(`${ENTRY_NAME}: handing in game/ and screenshots/`);
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
