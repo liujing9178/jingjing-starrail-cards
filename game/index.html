@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鲸鲸的星轨牌局 · Jingjing's Starrail Cards</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="brand-star">★</span><span data-i18n="brand">鲸鲸的星轨牌局</span></div>
+    <nav id="stage-pips" aria-label="stages"></nav>
+    <div class="top-actions">
+      <button id="btn-help" class="chip" type="button">? <span data-i18n="help">玩法</span></button>
+      <button id="btn-lang" class="chip" type="button">EN / 中文</button>
+      <button id="btn-sound" class="chip" type="button">♪ <span data-i18n="sound">音效</span></button>
+    </div>
+  </header>
+  <main id="screen"></main>
+  <footer id="hintbar"></footer>
+</div>
+<div id="fx" aria-hidden="true"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
